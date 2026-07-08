@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gov.co - CND</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&family=Fira+Code:wght@300..700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+    <style type="text/tailwindcss">
+      @import "tailwindcss";
+      @theme inline {
+        --color-background: var(--background);
+        --color-foreground: var(--foreground);
+        --color-primary: var(--primary);
+        --color-primary-foreground: var(--primary-foreground);
+        --color-secondary: var(--secondary);
+        --color-secondary-foreground: var(--secondary-foreground);
+        --color-tertiary: var(--tertiary);
+        --color-muted: var(--muted);
+        --color-muted-foreground: var(--muted-foreground);
+        --color-accent: var(--accent);
+        --color-destructive: var(--destructive);
+        --color-card: var(--card);
+        --color-card-foreground: var(--card-foreground);
+        --color-border: var(--border);
+        --color-input: var(--input);
+        --color-ring: var(--ring);
+        --radius-sm: calc(var(--radius) - 4px);
+        --radius-md: calc(var(--radius) - 2px);
+        --radius-lg: var(--radius);
+        --font-family-sans: var(--font-sans);
+        --font-family-heading: var(--font-heading);
+        --font-family-mono: var(--font-mono);
+      }
+      :root { --background: #ffffff;
+        --foreground: #004884;
+        --primary: #0943b5;
+        --primary-foreground: #ffffff;
+        --secondary: #3772ff;
+        --secondary-foreground: #ffffff;
+        --tertiary: #0943b5;
+        --muted: #f0f4f8;
+        --muted-foreground: #4a5568;
+        --accent: #004884;
+        --accent-foreground: #ffffff;
+        --card: #ffffff;
+        --card-foreground: #004884;
+        --destructive: #EF4444;
+        --border: #cbd5e1;
+        --input: #cbd5e1;
+        --ring: #0943b5;
+        --radius: 0.25rem;
+        --font-sans: Work Sans, sans-serif;
+        --font-heading: Work Sans, sans-serif;
+        --font-mono: JetBrains Mono, monospace;
+        --shadow-offset-x: 0;
+        --shadow-offset-y: 10;
+        --shadow-blur: 30;
+        --shadow-spread: -8;
+        --shadow-color: rgba(15, 23, 42, 0.12); }
+    </style>
+    <style>
+      .brand-gradient { background-image: linear-gradient(135deg, var(--primary), var(--accent)); }
+      .shadow-theme {
+        box-shadow:
+          calc(var(--shadow-offset-x, 0) * 1px) calc(var(--shadow-offset-y, 10) * 1px)
+          calc(var(--shadow-blur, 30) * 1px) calc(var(--shadow-spread, -8) * 1px)
+          var(--shadow-color, rgba(15, 23, 42, 0.12));
+      }
+    </style>
+  </head>
+  <body>
+<div class="min-h-screen w-full bg-background flex flex-col relative font-sans">
+  
+  <!-- SECCIÓN 1: [Header Navigation] -->
+  <header class="w-full bg-foreground py-3 px-8 md:px-24">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <!-- Logo gov.co simple alineado a la izquierda -->
+      <div class="bg-background px-3 py-1 rounded-sm flex items-center justify-center">
+        <span class="text-foreground font-bold text-base tracking-wider">gov<span class="text-[#FCD116]">.co</span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido Principal sin fondo gris, con padding lateral generoso -->
+  <main class="max-w-7xl mx-auto w-full px-8 md:px-24 py-10 flex-1 space-y-10">
+    
+    <!-- SECCIÓN 2: [Verification Form] -->
+    <section class="space-y-4">
+      <h2 class="text-xl font-heading font-bold text-foreground">
+        Verificación de Certificación Autoridad Indigena
+      </h2>
+      
+      <form class="space-y-4" onsubmit="event.preventDefault();">
+        <div class="flex flex-col sm:flex-row gap-4 items-end max-w-2xl">
+          <div class="flex-1 w-full space-y-1.5">
+            <label for="Codigo" class="block text-xs font-semibold text-foreground">
+              Codígo Certificado
+            </label>
+            <input 
+              id="Codigo" 
+              name="Codigo" 
+              type="text" 
+              value="c58f6d6d-a6d0-4ed4-a8e6-0a93316491e3" 
+              class="w-full px-4 py-2.5 bg-muted border border-border rounded text-sm text-foreground font-mono focus:outline-none focus:ring-2 focus:ring-foreground"
+              placeholder="Código Certificación"
+            />
+          </div>          
+        </div>
+      </form>
+    </section>
+
+    <!-- SECCIÓN 3: [Certificate Document] (Visualizador Oficial) -->
+    <section class="border border-border rounded-lg p-8 sm:p-12 bg-background text-slate-800 space-y-10 font-serif leading-relaxed text-sm md:text-base max-w-4xl shadow-sm">
+      
+      <!-- Encabezado del Documento Oficial con Logo Centrado -->
+      <div class="flex flex-col items-center text-center space-y-4 border-b border-slate-200 pb-6">
+        <!-- Logo institucional oficial -->
+        <img src="https://datos.mininterior.gov.co/VentanillaUnica/img/MininteriorBasico.png" class="h-20 object-contain" alt="Ministerio del Interior" />
+        <div class="space-y-1 font-sans">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-foreground">República de Colombia</h3>
+          <h4 class="text-xs font-bold uppercase text-foreground">Ministerio del Interior</h4>
+          <p class="text-[11px] text-slate-500 uppercase tracking-wider">Dirección de Asuntos Indígenas, Rom y Minorías</p>
+        </div>
+      </div>
+
+      <!-- Declaración del Suscrito Coordinador -->
+      <div class="space-y-6">
+        <p class="text-center font-bold uppercase tracking-wide font-sans text-xs text-slate-700 leading-normal">
+          EL(LA) SUSCRITO(A) COORDINADOR(A) DEL GRUPO DE INVESTIGACIÓN Y REGISTRO DE LA DIRECCIÓN DE ASUNTOS INDÍGENAS, ROM Y MINORÍAS DEL MINISTERIO DEL INTERIOR
+        </p>
+
+        <p class="text-center font-bold font-sans text-sm tracking-widest text-slate-950 py-2 border-y border-slate-100">
+          HACE CONSTAR
+        </p>
+
+        <!-- Párrafo 1: Registro de la Comunidad -->
+        <p class="text-justify text-slate-800 indent-8 font-sans text-xs sm:text-sm leading-relaxed">
+          Que consultado el sistema de información indígena de Colombia (SIIC), se registra la Comunidad Indígena <strong class="text-slate-950">BELLA VISTA</strong> por fuera de Resguardo, legalmente constituido por la Dirección General de Asuntos Indígenas (hoy dirección de asuntos indígenas Rom y minorías), mediante resolución N° 18 del 1 de Enero de 1900.
+        </p>
+
+        <!-- Párrafo 2: Registro de la Autoridad / Cabildo -->
+        <p class="text-justify text-slate-800 indent-8 font-sans text-xs sm:text-sm leading-relaxed">
+          Que, consultadas las bases de datos institucionales de registro de Autoridades y/o Cabildos indígenas de esta Dirección, se encuentra registrado el señor (a) <strong class="text-slate-950">YESICA PAOLA FLOREZ THERAN</strong> identificado (a) con cédula de ciudadanía número <strong class="text-slate-950">1100692668</strong>, en el cargo de <strong class="text-slate-950">Capitán(a) Menor</strong> de la comunidad Indígena <strong class="text-slate-950">BELLA VISTA</strong>, según Acta de elección o asamblea general de fecha 1 de Diciembre de 2025 y con fecha de posesión del 19 de Febrero de 2026, suscrita por la Alcaldía Municipal de <strong class="text-slate-950">SAMPUÉS</strong> del departamento <strong class="text-slate-950">SUCRE</strong>, para el período del 1 de Enero de 2026 al 31 de Diciembre de 2028.
+        </p>
+
+        <!-- Fecha de Verificación -->
+        <p class="text-justify text-slate-800 font-sans text-xs sm:text-sm pt-4">
+          Se verifica en Bogotá D.C., a los 8 días del mes de Julio del año 2026.
+        </p>
+      </div>
+
+      <!-- Pie de Firma del Documento -->
+      <div class="pt-12 border-t border-slate-100 flex flex-col items-center space-y-2">
+        <div class="h-16 flex items-center justify-center">
+          <!-- Firma Digital / Sello Oficial QR de Validación -->
+          <div class="border border-slate-300 p-1.5 bg-background flex items-center gap-3 rounded">
+            <iconify-icon icon="lucide:qr-code" class="text-4xl text-slate-700"></iconify-icon>
+            <div class="text-left font-sans text-[10px] leading-tight text-slate-500">
+              <p class="font-bold text-slate-700">Firma Digital Registrada</p>
+              <p>MinInterior Ventanilla Única</p>
+              <p class="font-mono">ID: c58f6d6d-a6d0-4ed4</p>
+            </div>
+          </div>
+        </div>
+        <p class="text-center font-sans text-xs font-bold text-slate-700 uppercase">
+          Grupo de Investigación y Registro — MinInterior
+        </p>
+      </div>
+
+      <!-- Nota de Aclaración Adicional -->
+      <div class="bg-slate-50 p-4 rounded border border-slate-200 text-center font-sans text-xs text-slate-600">
+        <strong>Cualquier aclaración adicional sobre el presente documento, favor escribir al correo: </strong>
+        <a href="mailto:siidecolombia@mininterior.gov.co" class="text-primary font-semibold hover:underline">siidecolombia@mininterior.gov.co</a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- SECCIÓN 5: [Footer Contact Section] -->
+  <footer class="w-full bg-primary text-primary-foreground py-12 px-8 md:px-24 border-t-4 border-[#FCD116]">
+    <div class="max-w-7xl mx-auto space-y-8">
+      
+      <div class="text-center md:text-left">
+        <h3 class="text-lg font-bold tracking-wider uppercase text-[#FCD116]">Contáctanos</h3>
+      </div>
+
+      <!-- Tres columnas de contacto centradas -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        <!-- Columna Correo -->
+        <div class="flex flex-col items-center space-y-2">
+          <div class="bg-background/10 p-3 rounded-full text-xl text-primary-foreground">
+            <iconify-icon icon="lucide:mail"></iconify-icon>
+          </div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-[#FCD116]">Correo electrónico</h4>
+          <a href="mailto:servicioalciudadano@mininterior.gov.co" class="text-xs hover:underline text-primary-foreground/90">servicioalciudadano@mininterior.gov.co</a>
+        </div>
+
+        <!-- Columna Teléfono -->
+        <div class="flex flex-col items-center space-y-2">
+          <div class="bg-background/10 p-3 rounded-full text-xl text-primary-foreground">
+            <iconify-icon icon="lucide:phone"></iconify-icon>
+          </div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-[#FCD116]">Contacto telefónico</h4>
+          <p class="text-xs text-primary-foreground/90">Línea Nacional: 01 8000 910 1010</p>
+        </div>
+
+        <!-- Columna Redes Sociales -->
+        <div class="flex flex-col items-center space-y-2">
+          <div class="bg-background/10 p-3 rounded-full text-xl text-primary-foreground">
+            <iconify-icon icon="lucide:globe"></iconify-icon>
+          </div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-[#FCD116]">Redes sociales</h4>
+          <div class="flex gap-3">
+            <a href="#" class="hover:text-[#FCD116] text-xs font-medium">Facebook</a>
+            <span class="text-primary-foreground/30">|</span>
+            <a href="#" class="hover:text-[#FCD116] text-xs font-medium">X (Twitter)</a>
+            <span class="text-primary-foreground/30">|</span>
+            <a href="#" class="hover:text-[#FCD116] text-xs font-medium">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enlaces del pie de página centrados -->
+      <div class="pt-8 border-t border-border/20 flex flex-col sm:flex-row justify-center items-center gap-6 text-xs text-primary-foreground/80">
+        <a href="#" class="hover:text-primary-foreground hover:underline">Sobre nosotros</a>
+        <span class="hidden sm:inline text-primary-foreground/30">•</span>
+        <a href="#" class="hover:text-primary-foreground hover:underline">Términos de uso</a>
+        <span class="hidden sm:inline text-primary-foreground/30">•</span>
+        <a href="#" class="hover:text-primary-foreground hover:underline">Mapa del sitio</a>
+      </div>
+
+    </div>
+  </footer>
+</div>
+</body></html>
